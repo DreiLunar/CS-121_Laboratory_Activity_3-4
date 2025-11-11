@@ -13,7 +13,7 @@
 | **Oliver, Jmar C.**           | [yeloooooooooooooo](https://github.com/yeloooooooooooooo)   |
 <br />
 
-# <p align=center> 🏹**Choose Your Weapon**⚔️
+# <p align=center> 🏹***Choose Your Weapon***⚔️
 
 ##  **Weapon Class: The Heart of the Weapon Management System🧙‍♂️**
 &ensp; The Weapon class serves as the cornerstone of our weapon management system. Building upon the foundation provided by the `AbstractWeapon` parent class, this implementation brings weapons to life with practical functionality and unique special abilities.
